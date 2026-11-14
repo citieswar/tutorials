@@ -4,6 +4,17 @@ This page records all game update logs, listed in reverse chronological order fo
 
 ---
 
+
+## November 13, 2026 - Units UI Improvements
+**Summary:**  
+- Redesigned the unit list layout to make unit information and available actions easier to view and manage
+- Added a **Unit Emblem System**: choose from available emblems or upload your own image to personalize each unit
+- Redesigned the Battle Report interface for clearer combat information
+- Click a unit's emblem or name to view its combat history and total distance traveled
+- Fixed an issue where some characters in Private Messages were incorrectly displayed as `?`
+
+📎 **Details:** [View full update →](https://www.reddit.com/r/citieswar/comments/1xvn6s5/cities_war_updates_november_13_2026_units_ui/)
+
 ## October 30, 2026 - City Hall & Fortifications Durability
 **Summary:**  
 - Added a **Durability System** to City Hall and Fortifications
