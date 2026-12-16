@@ -5,6 +5,14 @@ This page records all game update logs, listed in reverse chronological order fo
 ---
 
 
+## December 15, 2026 — Quests & Unit Editor Improvements
+**Summary:**  
+- Added **Main Quests**, allowing players to earn rewards by completing various tasks
+- Combined **Main Quests**, **Level Up**, and **Achievements** into a single **Quests** window, accessible through the existing Achievements button in the top-left corner
+- Improved the Unit Editor with real-time **Attack** and **Defense** value updates while editing units
+
+📎 **Details:** [View full update →](https://www.reddit.com/r/citieswar/comments/1yluzre/cities_war_updates_december_15_2026_quests_unit/)
+
 ## November 13, 2026 - Units UI Improvements
 **Summary:**  
 - Redesigned the unit list layout to make unit information and available actions easier to view and manage
